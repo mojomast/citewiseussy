@@ -1,0 +1,17 @@
+# Go build outputs
+/citewise
+/citewiseussy
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency/vendor cache
+vendor/
+
+# Local/editor noise
+.DS_Store
+*.swp
